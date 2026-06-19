@@ -1,5 +1,6 @@
 {
   "newFileLocation": "current",
   "useMarkdownLinks": true,
-  "attachmentFolderPath": "./"
+  "attachmentFolderPath": "./",
+  "alwaysUpdateLinks": true
 }

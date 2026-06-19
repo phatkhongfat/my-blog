@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "index"
             }
+          },
+          {
+            "id": "f051de66f1d5780b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/research/splunk-fundamental/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -78,7 +93,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "9b30761022c7f807",
@@ -164,26 +180,28 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "904d19def286e3df",
+  "active": "f051de66f1d5780b",
   "lastOpenFiles": [
-    "projects/research/tong-quan-ve-an-toan-thong-tin/Pasted image 20260429053634.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619115533.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619115526.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619115513.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619113417.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619113413.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619113356.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619112231.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619111452.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619111021.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619110827.png",
+    "projects/research/splunk-fundamental/Pasted image 20260619110806.png",
+    "projects/research/tong-quan-ve-an-toan-thong-tin/index.md",
+    "projects/research/splunk-fundamental/index.md",
+    "projects/research/_index.md",
+    "projects/research/splunk-fundamental",
     "projects/labs/port-swigger/_index.md",
     "projects/labs/port-swigger/sqli/Untitled.md",
     "projects/research/tong-quan-ve-an-toan-thong-tin/Untitled.canvas",
-    "projects/research/tong-quan-ve-an-toan-thong-tin/index.md",
-    "projects/research/_index.md",
     "projects/_index.md",
     "projects/labs/port-swigger/sqli/_index.md",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428104345.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428104322.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428091613.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428091528.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428091515.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428091454.png",
-    "projects/labs/port-swigger/sqli/Pasted image 20260428091448.png",
-    "projects/research/tong-quan-ve-an-toan-thong-tin/Pasted image 20260427194952.png",
-    "projects/research/tong-quan-ve-an-toan-thong-tin/feature.jpeg",
-    "projects/labs/port-swigger/features.jpg",
     "projects/labs/port-swigger/sqli/Untitled.canvas",
     "projects/labs/port-swigger/sqli/Untitled 1.base",
     "projects/labs/port-swigger/sqli/Untitled.base",
