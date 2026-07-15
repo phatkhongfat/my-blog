@@ -89,6 +89,7 @@ Quá trình xử lý dữ liệu của Splunk có thể được phân ra thành
 	- Metadata được áp dụng trên toàn bộ nguồn dữ liệu
 	- Splunk sẽ tự động áp dụng cấu hình mặc định
 	- Có thể override cấu hình mặc định khi input hoặc sau khi input
+	
 |Metadata|Default|
 |---|---|
 |`source`| Địa chỉ của file được input, hostname:port, hoặc tên sciprt|
@@ -97,5 +98,20 @@ Quá trình xử lý dữ liệu của Splunk có thể được phân ra thành
 |`index`| Mặc định là `main`|
 
 ### Thêm Input trên Splunk Web
-Splunk admin có vài cách để thêm Input
-![](Pasted%20image%2020260619115533.png)
+Splunk admin có vài cách để thêm Input thông qua giao diện
+
+- *Qua Add data trên dashboard*
+![604](Pasted%20image%2020260619115533.png)
+
+- *Thông qua Setting*
+![](Pasted%20image%2020260715091115.png)
+
+#### Giao diện Add data
+![](Pasted%20image%2020260715092241.png)
+
+- **Upload**: Tải lên file local, được lập chỉ mục 1 lần duy nhất. Dùng khi testing hoặc cho những data được tạo một lần và không bao giờ được update. Không tạo `inputs.conf`
+
+- **Monitor**: Cung cấp khả năng giám sát một lần hoặc liên tục đối với các tệp, thư mục, sự kiện HTTP, cổng mạng, hoặc các tập lệnh thu thập dữ liệu nằm trên các hệ thống Splunk Enterprise. Tùy chọn này rất hữu ích cho việc thử nghiệm các đầu vào.
+
+
+- **Forward**: Là nguồn đầu vào chính trong các môi trường sản xuất. Các máy từ xa sẽ thu thập và chuyển tiếp dữ liệu đến các indexers thông qua một cổng nhận (receiving port).
